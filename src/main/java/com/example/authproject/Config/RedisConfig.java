@@ -1,4 +1,4 @@
-package com.example.authproject.config;
+package com.example.authproject.Config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
